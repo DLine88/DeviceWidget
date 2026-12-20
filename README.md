@@ -1,5 +1,7 @@
 # DeviceWidget · Windows 外设桌面组件
 
+Windows 桌面外设组件，支持设备电量、分耳续航预测与音频控制。Java 17 + JavaFX + JNA。
+
 运行 `dist/DeviceWidget/DeviceWidget.exe`。复制时带上整个 `DeviceWidget` 目录，`app` 存放 JAR，`runtime` 是随包的 Java 17 运行环境。关闭窗口后单击通知区域的圆环图标恢复，右键托盘可退出、显示音量和移回主屏幕。
 ## V1.6.0　Redmi 闪联器电量
 
