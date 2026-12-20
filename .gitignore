@@ -1,0 +1,8 @@
+/target/
+/dist/
+/build.log
+/.idea/
+*.iml
+
+/research/
+*.apk

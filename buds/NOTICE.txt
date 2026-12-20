@@ -1,0 +1,3 @@
+BudsTray.Core (GPL-3.0), https://github.com/SedemDoku/BudsTray
+Revision bbfef2245deb27b53ef6cd745e8bf2dc615dc16b, protocol ported from MiBudsClient by CesurPolat.
+DeviceWidget changes: BluetoothEndPoint uses the .NET 7 SocketAddress indexer; Reader.cs is a read-only console entry point. Build with compile.ps1. See LICENSE.

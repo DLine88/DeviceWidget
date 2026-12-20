@@ -1,0 +1,68 @@
+.root { -fx-font-family: "Microsoft YaHei UI"; -fx-font-size: 12px; }
+.glass { -fx-accent: #38c59b; -fx-background-radius: 21; -fx-border-radius: 21; -fx-border-width: 1.4; -fx-border-color: linear-gradient(to bottom, #ffffffff 0%, #ffffff50 7%, #ffffff21 35%, #ffffff21 65%, #ffffff50 93%, #ffffffff 100%); }
+.dark { -ink: #f7faff; -soft: #ffffff08; -rail: #e8f4ff42; }
+.light { -ink: #152038; -soft: #ffffff35; -rail: #10284435; }
+.glass .label, .glass .button, .glass .combo-box > .list-cell, .glass .text-field { -fx-text-fill: -ink; }
+.glyph { -fx-stroke: -ink; }
+.ring { -fx-stroke: -rail; }
+.amount { -fx-font-family: 'Segoe UI Semibold'; }
+.glass .button, .glass .combo-box, .glass .text-field { -fx-background-color: -soft; -fx-background-radius: 12; -fx-padding: 5 9; -fx-cursor: hand; }
+.glass .combo-box { -fx-padding: 0 3; }
+.glass .text-field { -fx-cursor: text; -fx-padding: 4 2; -fx-font-family: 'Segoe UI Semibold'; -fx-font-size: 13px; }
+.glass .text-field:focused { -fx-background-color: #207dce; -fx-text-fill: white; }
+.glass .button:hover, .glass .combo-box:hover { -fx-background-color: #749cc755; }
+.glass .combo-box .arrow { -fx-background-color: -ink; }
+.combo-box-popup .list-view, .combo-box-popup .list-cell, .context-menu { -fx-background-color: #263345; -fx-text-fill: white; }
+.context-menu .label { -fx-text-fill: white; }
+.menu .arrow, .check-menu-item:checked .check { -fx-background-color: #aac3dd; }
+.combo-box-popup .list-cell:hover, .menu-item:focused { -fx-background-color: #38536c; }
+.glass .slider .track { -fx-background-color: -rail; -fx-pref-width: 5; -fx-pref-height: 5; }
+.glass .slider .thumb { -fx-background-color: white; -fx-padding: 7; -fx-cursor: hand; -fx-effect: dropshadow(gaussian,#111c333f,3,0,0,1); }
+.glass .slider:vertical .thumb { -fx-background-radius: 5; -fx-padding: 6 9; }
+
+.glass.dark .label { -fx-effect: dropshadow(gaussian,#161726a0,4,0,0,1); }
+.glass .music-seal { -fx-background-color: #c7a432; -fx-text-fill:white; -fx-background-radius:6; -fx-padding: 2 6; -fx-font-size:16; }
+.glass .big-volume { -fx-font-family:'Segoe UI Semibold'; -fx-font-size:37px; -fx-font-weight:bold; }
+.glass .destination { -fx-font-size:14px; }
+.subtle { -fx-opacity: .78; }
+.device-row { -fx-padding: 7 11; -fx-background-color: linear-gradient(to bottom right,#ffffff12,#ffffff04); -fx-background-radius:9; -fx-border-radius:9; -fx-border-color:linear-gradient(to bottom right,#ffffff99,#ffffff26 65%,#ffffff45); -fx-effect:dropshadow(gaussian,#11090030,5,0,0,2); }
+.device-row:hover { -fx-background-color:#ffffff40; }
+.device-row .label { -fx-font-size:13px; }
+.device-row .reading { -fx-font-family:'Segoe UI Semibold'; -fx-font-size:13px; }
+.glass .white-icon { -fx-stroke:white; }
+.glass .button, .glass .combo-box, .glass .text-field { -fx-background-radius: 8; }
+.glass .text-field { -fx-background-color: transparent; }
+.glass .text-field:hover { -fx-background-color: -soft; }
+.glass .text-field:focused { -fx-background-color: #3168a6; -fx-text-fill: white; }
+.glass .button { -fx-padding: 5 7; }
+.glass .slider:vertical .thumb { -fx-padding: 5 8; }
+.glass.dark .button, .glass.dark .combo-box > .list-cell, .glass.dark .text-field { -fx-effect: dropshadow(gaussian,#14172280,4,0,0,1); }
+/* 弹层使用独立底色，浅色壁纸上也能看清选项。 */
+.context-menu, .combo-box-popup .list-view, .rename-box {
+    -fx-background-color: rgba(31,35,44,.94);
+    -fx-background-radius: 15;
+    -fx-border-color: linear-gradient(to bottom,#ffffff75,#ffffff22);
+    -fx-border-radius: 15;
+    -fx-border-width: 1;
+    -fx-padding: 6;
+}
+.context-menu .menu-item, .combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 7 11;
+    -fx-text-fill: #f4f6fb;
+}
+.context-menu .menu-item:focused, .combo-box-popup .list-cell:hover { -fx-background-color: #ffffff20; }
+.combo-box-popup .list-cell:filled:selected { -fx-background-color: #408cd763; }
+.context-menu .separator .line { -fx-border-color: #ffffff25 transparent transparent transparent; }
+.context-menu .menu-item .graphic-container { -fx-padding: 0 7 0 0; }
+.glass .text-field:focused { -fx-background-color: #ffffff18; -fx-border-color: #8bc7ff; -fx-border-radius: 8; -fx-border-insets: 1; -fx-text-fill: -ink; }
+.glass .text-field { -fx-border-color: transparent; -fx-border-width: 1; }
+.glass .slider:hover .thumb { -fx-effect: dropshadow(gaussian,#9ad6ff99,7,0,0,0); }
+.glass.rename-box { -fx-padding: 20; -fx-background-radius: 21; -fx-border-radius: 21; }
+.rename-box .dialog-title { -fx-font-size: 16px; -fx-font-weight: bold; }
+.rename-box .text-field { -fx-padding: 8 10; -fx-background-color: #ffffff12; }
+.rename-box .button { -fx-padding: 6 18; -fx-background-color: #ffffff19; }
+.rename-box .primary { -fx-background-color: #2974cc; }
+.rename-box .primary:hover { -fx-background-color: #3886dd; }
+.size-hint { -fx-text-fill: white; -fx-background-color: #151a25df; -fx-background-radius: 12; -fx-padding: 6 12; -fx-font-size: 14px; }
